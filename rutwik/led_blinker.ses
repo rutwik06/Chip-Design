@@ -1,0 +1,179 @@
+(session led_blinker
+  (base_design led_blinker)
+  (placement
+    (resolution um 10)
+    (component "SOIC-8_3.9x4.9mm_P1.27mm"
+      (place U1 250000 -170000 front 0)
+    )
+    (component R_0805_2012Metric
+      (place R3 330000 -80000 front 0)
+      (place R1 120000 -80000 front 0)
+      (place R2 190000 -80000 front 0)
+    )
+    (component C_0603_1608Metric
+      (place C2 310000 -260000 front 0)
+    )
+    (component LED_0805_2012Metric
+      (place D1 410000 -80000 front 180)
+    )
+    (component C_0805_2012Metric
+      (place C1 190000 -260000 front 0)
+    )
+  )
+  (was_is
+  )
+  (routes 
+    (resolution um 10)
+    (parser
+      (host_cad "KiCad's Pcbnew")
+      (host_version "9.0.7-9.0.7~ubuntu25.10.1")
+    )
+    (library_out 
+      (padstack "Via[0-1]_600:300_um"
+        (shape
+          (circle F.Cu 6000 0 0)
+        )
+        (shape
+          (circle B.Cu 6000 0 0)
+        )
+        (attach off)
+      )
+      (padstack "Via[0-1]_600:300_um"
+        (shape
+          (circle F.Cu 6000 0 0)
+        )
+        (shape
+          (circle B.Cu 6000 0 0)
+        )
+        (attach off)
+      )
+    )
+    (network_out 
+      (net GND
+        (wire
+          (path F.Cu 2000
+            225250 -150950
+            306583 -69617
+            325832 -69617
+            329415 -73200
+            329415 -90494
+          )
+        )
+        (wire
+          (path F.Cu 2000
+            419375 -80000
+            408881 -90494
+            329415 -90494
+          )
+        )
+        (wire
+          (path F.Cu 2000
+            329415 -90494
+            329415 -248335
+            317750 -260000
+          )
+        )
+        (wire
+          (path F.Cu 2000
+            317750 -260000
+            309778 -267972
+            207472 -267972
+            199500 -260000
+          )
+        )
+      )
+      (net NET_CV_C2
+        (wire
+          (path F.Cu 2000
+            274750 -189050
+            302250 -216550
+            302250 -260000
+          )
+        )
+      )
+      (net NET_Q_R3
+        (wire
+          (path F.Cu 2000
+            225250 -176350
+            228918 -176350
+            320875 -84393
+            320875 -80000
+          )
+        )
+      )
+      (net NET_R3_LED
+        (wire
+          (path F.Cu 2000
+            400625 -80000
+            339125 -80000
+          )
+        )
+      )
+      (net NET_THR_TR_C1
+        (wire
+          (path F.Cu 2000
+            199125 -80000
+            185033 -65908
+            103187 -65908
+            98515 -70580
+            98515 -178015
+            180500 -260000
+          )
+        )
+        (wire
+          (path F.Cu 2000
+            225250 -163650
+            221157 -163650
+            199125 -141618
+            199125 -80000
+          )
+        )
+        (wire
+          (path F.Cu 2000
+            180500 -260000
+            264150 -176350
+            274750 -176350
+          )
+        )
+      )
+      (net NET_VCC_R1_DIS
+        (wire
+          (path F.Cu 2000
+            274750 -163650
+            266797 -163650
+            235374 -195073
+            210601 -195073
+            102566 -87038
+            102566 -72794
+            105387 -69973
+            119098 -69973
+            129125 -80000
+          )
+        )
+        (wire
+          (path F.Cu 2000
+            129125 -80000
+            180875 -80000
+          )
+        )
+      )
+      (net VCC
+        (wire
+          (path F.Cu 2000
+            274750 -150950
+            266797 -150950
+            228697 -189050
+            225250 -189050
+          )
+        )
+        (wire
+          (path F.Cu 2000
+            110875 -80000
+            219925 -189050
+            225250 -189050
+          )
+        )
+      )
+    )
+  )
+)

@@ -1,0 +1,30 @@
+DSN export: True
+Running: java -jar /home/boltzmann6/chip_design/chip_design/layout_generation/freerouting/integrations/KiCad/kicad-freerouting/plugins/jar/freerouting-2.1.0.jar -de /home/boltzmann6/chip_design/chip_design/rutwik/arduino_uno_r3_usbc.dsn -do /home/boltzmann6/chip_design/chip_design/rutwik/arduino_uno_r3_usbc.ses -mp 1 -mt 8 -da --gui.enabled=false --logging.console.level=WARN
+JAR rc: 143
+JAR stdout (tail):
+ 2026-06-30 11:55:56.840 INFO   [2F9471\699DFD] Auto-router pass #573 on board '0c4565260cb5e6aff3c14f8bb0247e2d' was completed in 1.42 seconds with the score of 970.37 (6 unrouted), using 401072.91 CPU seconds and 601167 MB memory.
+2026-06-30 11:55:57.300 INFO   [2F9471\699DFD] Auto-router pass #574 on board 'b7963fb9af1dca2ef5c582b4ecc8ce02' was completed in 0.43 seconds with the score of 970.37 (6 unrouted), using 401072.91 CPU seconds and 601167 MB memory.
+2026-06-30 11:55:57.548 INFO   [2F9471\699DFD] Auto-router pass #575 on board 'b7963fb9af1dca2ef5c582b4ecc8ce02' was completed in 0.24 seconds with the score of 970.37 (6 unrouted), using 401965.69 CPU seconds and 601945 MB memory.
+2026-06-30 11:56:00.708 INFO   [2F9471\699DFD] Restoring an earlier board that has the score of 970.37 (6 unrouted).
+2026-06-30 11:56:00.708 INFO   [2F9471\699DFD] Auto-router pass #576 on board 'b7963fb9af1dca2ef5c582b4ecc8ce02' was completed in 3.15 seconds with the score of 970.37 (6 unrouted), using 404650.00 CPU seconds and 603824 MB memory.
+2026-06-30 11:56:02.141 INFO   [2F9471\699DFD] Auto-router pass #577 on board '0c4565260cb5e6aff3c14f8bb0247e2d' was completed in 1.42 seconds with the score of 970.37 (6 unrouted), using 405546.75 CPU seconds and 604500 MB memory.
+2026-06-30 11:56:02.542 INFO   [2F9471\699DFD] Auto-router pass #578 on board '0c4565260cb5e6aff3c14f8bb0247e2d' was completed in 0.39 seconds with the score of 970.37 (6 unrouted), using 406444.50 CPU seconds and 605288 MB memory.
+2026-06-30 11:56:02.788 INFO   [2F9471\699DFD] Auto-router pass #579 on board '0c4565260cb5e6aff3c14f8bb0247e2d' was completed in 0.24 seconds with the score of 970.37 (6 unrouted), using 406444.50 CPU seconds and 605288 MB memory.
+2026-06-30 11:56:06.553 INFO   [2F9471\699DFD] Restoring an earlier board that has the score of 970.37 (6 unrouted).
+2026-06-30 11:56:06.553 INFO   [2F9471\699DFD] Auto-router pass #580 on board '0c4565260cb5e6aff3c14f8bb0247e2d' was completed in 3.75 seconds with the score of 970.37 (6 unrouted), using 410045.44 CPU seconds and 607761 MB memory.
+2026-06-30 11:56:08.087 INFO   [2F9471\699DFD] Auto-router pass #581 on board '0c4565260cb5e6aff3c14f8bb0247e2d' was completed in 1.52 seconds with the score of 970.37 (6 unrouted), using 410948.16 CPU seconds and 608437 MB memory.
+2026-06-30 11:56:08.535 INFO   [2F9471\699DFD] Auto-router pass #582 on board 'dcea17f9ef58b88080c15f17abe41923' was completed in 0.42 seconds with the score of 970.37 (6 unrouted), using 411851.88 CPU seconds and 609182 MB memory.
+2026-06-30 11:56:08.782 INFO   [2F9471\699DFD] Auto-router pass #583 on board 'dcea17f9ef58b88080c15f17abe41923' was completed in 0.24 seconds with the score of 970.37 (6 unrouted), using 411851.88 CPU seconds and 609182 MB memory.
+2026-06-30 11:56:12.532 INFO   [2F9471\699DFD] Restoring an earlier board that has the score of 970.37 (6 unrouted).
+2026-06-30 11:56:12.532 INFO   [2F9471\699DFD] Auto-router pass #584 on board 'dcea17f9ef58b88080c15f17abe41923' was completed in 3.74 seconds with the score of 970.37 (6 unrouted), using 415476.66 CPU seconds and 611665 MB memory.
+JAR stderr (tail):
+ 2026-06-30 11:48:55.046 ERROR  AutorouteEngine.autoroute_connection: Exception in maze_search_algo.find_connection
+java.lang.NullPointerException: null
+2026-06-30 11:48:55.222 ERROR  AutorouteEngine.autoroute_connection: Exception in maze_search_algo.find_connection
+java.lang.NullPointerException: null
+2026-06-30 11:50:20.146 ERROR  AutorouteEngine.autoroute_connection: Exception in maze_search_algo.find_connection
+java.lang.NullPointerException: null
+2026-06-30 11:53:27.117 ERROR  AutorouteEngine.autoroute_connection: Exception in maze_search_algo.find_connection
+java.lang.NullPointerException: null
+SES exists: False 0
+No SES produced — routing failed.
