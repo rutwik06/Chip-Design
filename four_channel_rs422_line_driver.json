@@ -1,0 +1,332 @@
+{
+  "components": [
+    {
+      "ref": "U1",
+      "type": "Interface:AM26LS31CD",
+      "value": "AM26LS31CD",
+      "footprint": "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm",
+      "x": 147.32,
+      "y": 96.52
+    },
+    {
+      "ref": "J1",
+      "type": "conn_01x02",
+      "value": "POWER_5V",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+      "x": 35.56,
+      "y": 35.56
+    },
+    {
+      "ref": "J2",
+      "type": "Connector_Generic:Conn_01x06",
+      "value": "LOGIC_INPUTS",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical",
+      "x": 35.56,
+      "y": 91.44
+    },
+    {
+      "ref": "J3",
+      "type": "Connector_Generic:Conn_01x08",
+      "value": "RS422_OUTPUTS",
+      "footprint": "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-8-5.08_1x08_P5.08mm_Horizontal",
+      "x": 246.38,
+      "y": 96.52
+    },
+    {
+      "ref": "C1",
+      "type": "capacitor",
+      "value": "100nF",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "x": 83.82,
+      "y": 35.56
+    },
+    {
+      "ref": "C2",
+      "type": "capacitor",
+      "value": "10uF",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "x": 106.68,
+      "y": 35.56
+    },
+    {
+      "ref": "R1",
+      "type": "resistor",
+      "value": "10k",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "x": 101.6,
+      "y": 66.04
+    },
+    {
+      "ref": "R2",
+      "type": "resistor",
+      "value": "10k",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "x": 101.6,
+      "y": 121.92
+    },
+    {
+      "ref": "PWR1",
+      "type": "pwr_flag",
+      "value": "PWR_FLAG",
+      "x": 63.5,
+      "y": 25.4
+    },
+    {
+      "ref": "PWR2",
+      "type": "pwr_flag",
+      "value": "PWR_FLAG",
+      "x": 63.5,
+      "y": 45.72
+    }
+  ],
+  "nets": [
+    {
+      "name": "VDD",
+      "pins": [
+        {
+          "ref": "U1",
+          "pin": "16"
+        },
+        {
+          "ref": "J1",
+          "pin": "1"
+        },
+        {
+          "ref": "C1",
+          "pin": "1"
+        },
+        {
+          "ref": "C2",
+          "pin": "1"
+        },
+        {
+          "ref": "R1",
+          "pin": "1"
+        },
+        {
+          "ref": "PWR1",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "GND",
+      "pins": [
+        {
+          "ref": "U1",
+          "pin": "8"
+        },
+        {
+          "ref": "J1",
+          "pin": "2"
+        },
+        {
+          "ref": "C1",
+          "pin": "2"
+        },
+        {
+          "ref": "C2",
+          "pin": "2"
+        },
+        {
+          "ref": "R2",
+          "pin": "2"
+        },
+        {
+          "ref": "PWR2",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "IN1",
+      "pins": [
+        {
+          "ref": "U1",
+          "pin": "1"
+        },
+        {
+          "ref": "J2",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "IN2",
+      "pins": [
+        {
+          "ref": "U1",
+          "pin": "7"
+        },
+        {
+          "ref": "J2",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "IN3",
+      "pins": [
+        {
+          "ref": "U1",
+          "pin": "9"
+        },
+        {
+          "ref": "J2",
+          "pin": "3"
+        }
+      ]
+    },
+    {
+      "name": "IN4",
+      "pins": [
+        {
+          "ref": "U1",
+          "pin": "15"
+        },
+        {
+          "ref": "J2",
+          "pin": "4"
+        }
+      ]
+    },
+    {
+      "name": "EN_G",
+      "pins": [
+        {
+          "ref": "U1",
+          "pin": "4"
+        },
+        {
+          "ref": "J2",
+          "pin": "5"
+        },
+        {
+          "ref": "R1",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "EN_NG",
+      "pins": [
+        {
+          "ref": "U1",
+          "pin": "12"
+        },
+        {
+          "ref": "J2",
+          "pin": "6"
+        },
+        {
+          "ref": "R2",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "CH1_Y",
+      "pins": [
+        {
+          "ref": "U1",
+          "pin": "2"
+        },
+        {
+          "ref": "J3",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "CH1_Z",
+      "pins": [
+        {
+          "ref": "U1",
+          "pin": "3"
+        },
+        {
+          "ref": "J3",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "CH2_Y",
+      "pins": [
+        {
+          "ref": "U1",
+          "pin": "6"
+        },
+        {
+          "ref": "J3",
+          "pin": "3"
+        }
+      ]
+    },
+    {
+      "name": "CH2_Z",
+      "pins": [
+        {
+          "ref": "U1",
+          "pin": "5"
+        },
+        {
+          "ref": "J3",
+          "pin": "4"
+        }
+      ]
+    },
+    {
+      "name": "CH3_Y",
+      "pins": [
+        {
+          "ref": "U1",
+          "pin": "10"
+        },
+        {
+          "ref": "J3",
+          "pin": "5"
+        }
+      ]
+    },
+    {
+      "name": "CH3_Z",
+      "pins": [
+        {
+          "ref": "U1",
+          "pin": "11"
+        },
+        {
+          "ref": "J3",
+          "pin": "6"
+        }
+      ]
+    },
+    {
+      "name": "CH4_Y",
+      "pins": [
+        {
+          "ref": "U1",
+          "pin": "14"
+        },
+        {
+          "ref": "J3",
+          "pin": "7"
+        }
+      ]
+    },
+    {
+      "name": "CH4_Z",
+      "pins": [
+        {
+          "ref": "U1",
+          "pin": "13"
+        },
+        {
+          "ref": "J3",
+          "pin": "8"
+        }
+      ]
+    }
+  ]
+}

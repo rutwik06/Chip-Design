@@ -1,0 +1,25 @@
+** Drc report for bldc_driver.kicad_pcb **
+** Created on 2026-07-01T11:36:49+0000 **
+
+** Found 5 DRC violations **
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(14.4750 mm, 12.1308 mm): Track [BST_U] on F.Cu, length 0.4442 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(14.4750 mm, 12.1308 mm): Track [BST_U] on B.Cu, length 0.4442 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(63.1026 mm, 36.0526 mm): Track [BST_V] on B.Cu, length 0.5258 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(15.9569 mm, 59.0053 mm): Track [BST_W] on F.Cu, length 0.4640 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(15.9569 mm, 59.0053 mm): Track [BST_W] on B.Cu, length 0.4640 mm
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** End of Report **

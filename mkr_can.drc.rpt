@@ -1,0 +1,13 @@
+** Drc report for mkr_can_shield.kicad_pcb **
+** Created on 2026-07-02T07:40:22+0000 **
+
+** Found 1 DRC violations **
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(50.0000 mm, 9.8300 mm): Reference field of D2
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** End of Report **

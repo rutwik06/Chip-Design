@@ -1,0 +1,90 @@
+** Drc report for four_channel_rs422_line_driver.kicad_pcb **
+** Created on 2026-07-03T10:52:35+0000 **
+
+** Found 0 DRC violations **
+
+** Found 20 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(39.5250 mm, 21.8250 mm): Pad 2 [CH1_Y] of U1 on F.Cu
+    @(77.0000 mm, 39.0000 mm): PTH pad 1 [CH1_Y] of J3
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(39.5250 mm, 23.0950 mm): Pad 3 [CH1_Z] of U1 on F.Cu
+    @(77.0000 mm, 33.9200 mm): PTH pad 2 [CH1_Z] of J3
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(39.5250 mm, 26.9050 mm): Pad 6 [CH2_Y] of U1 on F.Cu
+    @(77.0000 mm, 28.8400 mm): PTH pad 3 [CH2_Y] of J3
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(39.5250 mm, 25.6350 mm): Pad 5 [CH2_Z] of U1 on F.Cu
+    @(77.0000 mm, 23.7600 mm): PTH pad 4 [CH2_Z] of J3
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(44.4750 mm, 28.1750 mm): Pad 10 [CH3_Y] of U1 on F.Cu
+    @(77.0000 mm, 18.6800 mm): PTH pad 5 [CH3_Y] of J3
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(44.4750 mm, 26.9050 mm): Pad 11 [CH3_Z] of U1 on F.Cu
+    @(77.0000 mm, 13.6000 mm): PTH pad 6 [CH3_Z] of J3
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(44.4750 mm, 23.0950 mm): Pad 14 [CH4_Y] of U1 on F.Cu
+    @(77.0000 mm, 8.5200 mm): PTH pad 7 [CH4_Y] of J3
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(44.4750 mm, 24.3650 mm): Pad 13 [CH4_Z] of U1 on F.Cu
+    @(77.0000 mm, 3.4400 mm): PTH pad 8 [CH4_Z] of J3
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(29.9125 mm, 19.0000 mm): Pad 2 [EN_G] of R1 on F.Cu
+    @(8.0000 mm, 35.1600 mm): PTH pad 5 [EN_G] of J2
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(39.5250 mm, 24.3650 mm): Pad 4 [EN_G] of U1 on F.Cu
+    @(29.9125 mm, 19.0000 mm): Pad 2 [EN_G] of R1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(8.0000 mm, 37.7000 mm): PTH pad 6 [EN_NG] of J2
+    @(28.0875 mm, 34.0000 mm): Pad 1 [EN_NG] of R2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(28.0875 mm, 34.0000 mm): Pad 1 [EN_NG] of R2 on F.Cu
+    @(44.4750 mm, 25.6350 mm): Pad 12 [EN_NG] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(8.0000 mm, 25.0000 mm): PTH pad 1 [IN1] of J2
+    @(39.5250 mm, 20.5550 mm): Pad 1 [IN1] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(8.0000 mm, 27.5400 mm): PTH pad 2 [IN2] of J2
+    @(39.5250 mm, 28.1750 mm): Pad 7 [IN2] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(8.0000 mm, 30.0800 mm): PTH pad 3 [IN3] of J2
+    @(44.4750 mm, 29.4450 mm): Pad 9 [IN3] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(8.0000 mm, 32.6200 mm): PTH pad 4 [IN4] of J2
+    @(44.4750 mm, 21.8250 mm): Pad 15 [IN4] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(8.0000 mm, 8.0000 mm): PTH pad 1 [VDD] of J1
+    @(28.0875 mm, 19.0000 mm): Pad 1 [VDD] of R1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(28.0875 mm, 19.0000 mm): Pad 1 [VDD] of R1 on F.Cu
+    @(35.0500 mm, 11.0000 mm): Pad 1 [VDD] of C1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(44.4750 mm, 20.5550 mm): Pad 16 [VDD] of U1 on F.Cu
+    @(47.0500 mm, 11.0000 mm): Pad 1 [VDD] of C2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(47.0500 mm, 11.0000 mm): Pad 1 [VDD] of C2 on F.Cu
+    @(35.0500 mm, 11.0000 mm): Pad 1 [VDD] of C1 on F.Cu
+
+** Found 0 Footprint errors **
+
+** End of Report **

@@ -1,0 +1,456 @@
+{
+  "components": [
+    {
+      "ref": "U2",
+      "type": "Driver_FET:IR2104",
+      "value": "IR2104",
+      "x": 38.1,
+      "y": 50.8,
+      "rotation": 0
+    },
+    {
+      "ref": "U3",
+      "type": "Driver_FET:IR2104",
+      "value": "IR2104",
+      "x": 38.1,
+      "y": 114.3,
+      "rotation": 0
+    },
+    {
+      "ref": "U4",
+      "type": "Driver_FET:IR2104",
+      "value": "IR2104",
+      "x": 38.1,
+      "y": 177.8,
+      "rotation": 0
+    },
+    {
+      "ref": "Q1",
+      "type": "Device:Q_NMOS",
+      "value": "IRLR7843",
+      "x": 88.9,
+      "y": 50.8,
+      "rotation": 0
+    },
+    {
+      "ref": "Q2",
+      "type": "Device:Q_NMOS",
+      "value": "IRLR7843",
+      "x": 114.3,
+      "y": 50.8,
+      "rotation": 0
+    },
+    {
+      "ref": "Q3",
+      "type": "Device:Q_NMOS",
+      "value": "IRLR7843",
+      "x": 88.9,
+      "y": 114.3,
+      "rotation": 0
+    },
+    {
+      "ref": "Q4",
+      "type": "Device:Q_NMOS",
+      "value": "IRLR7843",
+      "x": 114.3,
+      "y": 114.3,
+      "rotation": 0
+    },
+    {
+      "ref": "Q5",
+      "type": "Device:Q_NMOS",
+      "value": "IRLR7843",
+      "x": 88.9,
+      "y": 177.8,
+      "rotation": 0
+    },
+    {
+      "ref": "Q6",
+      "type": "Device:Q_NMOS",
+      "value": "IRLR7843",
+      "x": 114.3,
+      "y": 177.8,
+      "rotation": 0
+    },
+    {
+      "ref": "C1",
+      "type": "C",
+      "value": "1uF",
+      "x": 101.6,
+      "y": 63.5,
+      "rotation": 0
+    },
+    {
+      "ref": "C2",
+      "type": "C",
+      "value": "1uF",
+      "x": 101.6,
+      "y": 127.0,
+      "rotation": 0
+    },
+    {
+      "ref": "C3",
+      "type": "C",
+      "value": "1uF",
+      "x": 101.6,
+      "y": 190.5,
+      "rotation": 0
+    },
+    {
+      "ref": "C4",
+      "type": "C",
+      "value": "22uF",
+      "x": 15.24,
+      "y": 50.8,
+      "rotation": 0
+    },
+    {
+      "ref": "C5",
+      "type": "C",
+      "value": "100nF",
+      "x": 15.24,
+      "y": 177.8,
+      "rotation": 0
+    },
+    {
+      "ref": "J1",
+      "type": "Connector_Generic:Conn_01x03",
+      "value": "CTRL",
+      "x": 12.7,
+      "y": 114.3,
+      "rotation": 0
+    },
+    {
+      "ref": "J2",
+      "type": "Connector_Generic:Conn_01x03",
+      "value": "MOTOR",
+      "x": 158.75,
+      "y": 114.3,
+      "rotation": 0
+    }
+  ],
+  "nets": [
+    {
+      "name": "VMOT",
+      "pins": [
+        {
+          "ref": "Q1",
+          "pin": "D"
+        },
+        {
+          "ref": "Q3",
+          "pin": "D"
+        },
+        {
+          "ref": "Q5",
+          "pin": "D"
+        },
+        {
+          "ref": "C4",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "GND",
+      "pins": [
+        {
+          "ref": "Q2",
+          "pin": "S"
+        },
+        {
+          "ref": "Q4",
+          "pin": "S"
+        },
+        {
+          "ref": "Q6",
+          "pin": "S"
+        },
+        {
+          "ref": "U2",
+          "pin": "4"
+        },
+        {
+          "ref": "U3",
+          "pin": "4"
+        },
+        {
+          "ref": "U4",
+          "pin": "4"
+        },
+        {
+          "ref": "C4",
+          "pin": "2"
+        },
+        {
+          "ref": "C5",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "VCC",
+      "pins": [
+        {
+          "ref": "U2",
+          "pin": "1"
+        },
+        {
+          "ref": "U3",
+          "pin": "1"
+        },
+        {
+          "ref": "U4",
+          "pin": "1"
+        },
+        {
+          "ref": "U2",
+          "pin": "3"
+        },
+        {
+          "ref": "U3",
+          "pin": "3"
+        },
+        {
+          "ref": "U4",
+          "pin": "3"
+        },
+        {
+          "ref": "C5",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "PHASE_U",
+      "pins": [
+        {
+          "ref": "Q1",
+          "pin": "S"
+        },
+        {
+          "ref": "Q2",
+          "pin": "D"
+        },
+        {
+          "ref": "U2",
+          "pin": "6"
+        },
+        {
+          "ref": "C1",
+          "pin": "2"
+        },
+        {
+          "ref": "J2",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "PHASE_V",
+      "pins": [
+        {
+          "ref": "Q3",
+          "pin": "S"
+        },
+        {
+          "ref": "Q4",
+          "pin": "D"
+        },
+        {
+          "ref": "U3",
+          "pin": "6"
+        },
+        {
+          "ref": "C2",
+          "pin": "2"
+        },
+        {
+          "ref": "J2",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "PHASE_W",
+      "pins": [
+        {
+          "ref": "Q5",
+          "pin": "S"
+        },
+        {
+          "ref": "Q6",
+          "pin": "D"
+        },
+        {
+          "ref": "U4",
+          "pin": "6"
+        },
+        {
+          "ref": "C3",
+          "pin": "2"
+        },
+        {
+          "ref": "J2",
+          "pin": "3"
+        }
+      ]
+    },
+    {
+      "name": "BST_U",
+      "pins": [
+        {
+          "ref": "U2",
+          "pin": "8"
+        },
+        {
+          "ref": "C1",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "BST_V",
+      "pins": [
+        {
+          "ref": "U3",
+          "pin": "8"
+        },
+        {
+          "ref": "C2",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "BST_W",
+      "pins": [
+        {
+          "ref": "U4",
+          "pin": "8"
+        },
+        {
+          "ref": "C3",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "HG_U",
+      "pins": [
+        {
+          "ref": "U2",
+          "pin": "7"
+        },
+        {
+          "ref": "Q1",
+          "pin": "G"
+        }
+      ]
+    },
+    {
+      "name": "HG_V",
+      "pins": [
+        {
+          "ref": "U3",
+          "pin": "7"
+        },
+        {
+          "ref": "Q3",
+          "pin": "G"
+        }
+      ]
+    },
+    {
+      "name": "HG_W",
+      "pins": [
+        {
+          "ref": "U4",
+          "pin": "7"
+        },
+        {
+          "ref": "Q5",
+          "pin": "G"
+        }
+      ]
+    },
+    {
+      "name": "LG_U",
+      "pins": [
+        {
+          "ref": "U2",
+          "pin": "5"
+        },
+        {
+          "ref": "Q2",
+          "pin": "G"
+        }
+      ]
+    },
+    {
+      "name": "LG_V",
+      "pins": [
+        {
+          "ref": "U3",
+          "pin": "5"
+        },
+        {
+          "ref": "Q4",
+          "pin": "G"
+        }
+      ]
+    },
+    {
+      "name": "LG_W",
+      "pins": [
+        {
+          "ref": "U4",
+          "pin": "5"
+        },
+        {
+          "ref": "Q6",
+          "pin": "G"
+        }
+      ]
+    },
+    {
+      "name": "HU_IN",
+      "pins": [
+        {
+          "ref": "U2",
+          "pin": "2"
+        },
+        {
+          "ref": "J1",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "HV_IN",
+      "pins": [
+        {
+          "ref": "U3",
+          "pin": "2"
+        },
+        {
+          "ref": "J1",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "HW_IN",
+      "pins": [
+        {
+          "ref": "U4",
+          "pin": "2"
+        },
+        {
+          "ref": "J1",
+          "pin": "3"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+ERC report (2026-07-02T10:29:45+0000, Encoding UTF8)
+
+***** Sheet /
+[pin_to_pin]: Pins of type Output and Power output are connected
+    ; error
+    @(163.83 mm, 93.98 mm): Symbol U1 Pin 3 [Q, Output, Line]
+    @(74.93 mm, 101.60 mm): Symbol #FLG002 Pin 1 [Power output, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(194.31 mm, 90.17 mm): Symbol R3 Pin 1 [Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(194.31 mm, 97.79 mm): Symbol R3 Pin 2 [Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(218.44 mm, 93.98 mm): Symbol D1 Pin 1 [K, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(226.06 mm, 93.98 mm): Symbol D1 Pin 2 [A, Passive, Line]
+[multiple_net_names]: Both GND and LED_OUT are attached to the same items; GND will be used in the netlist
+    ; warning
+    @(82.55 mm, 101.60 mm): Global Label 'GND'
+    @(171.45 mm, 93.98 mm): Global Label 'LED_OUT'
+
+ ** ERC messages: 6  Errors 5  Warnings 1
