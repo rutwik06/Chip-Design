@@ -1,0 +1,24 @@
+11:07:39: Debug: Adding duplicate image handler for 'PNG file'
+11:07:39: Debug: Adding duplicate image handler for 'JPEG file'
+11:07:39: Debug: Adding duplicate image handler for 'TIFF file'
+11:07:39: Debug: Adding duplicate image handler for 'GIF file'
+11:07:39: Debug: Adding duplicate image handler for 'PNM file'
+11:07:39: Debug: Adding duplicate image handler for 'PCX file'
+11:07:39: Debug: Adding duplicate image handler for 'IFF file'
+11:07:39: Debug: Adding duplicate image handler for 'Windows icon file'
+11:07:39: Debug: Adding duplicate image handler for 'Windows cursor file'
+11:07:39: Debug: Adding duplicate image handler for 'Windows animated cursor file'
+11:07:39: Debug: Adding duplicate image handler for 'TGA file'
+11:07:39: Debug: Adding duplicate image handler for 'XPM file'
+
+=== [Step 8] FreeRouting Autorouter ===
+  [FREEROUTER] Using JAR: /home/boltzmann6/chip_design/chip_design/layout_generation/freerouting/integrations/KiCad/kicad-freerouting/plugins/jar/freerouting-2.1.0.jar
+  [FREEROUTER] Stripping 0 existing track(s)/via(s)...
+  [FREEROUTER] DSN exported: /home/boltzmann6/chip_design/chip_design/rutwik/arduino_uno_r3_usbc.dsn (48726 bytes)
+  [FREEROUTER] Running: java -jar /home/boltzmann6/chip_design/chip_design/layout_generation/freerouting/integrations/KiCad/kicad-freerouting/plugins/jar/freerouting-2.1.0.jar -de /home/boltzmann6/chip_design/chip_design/rutwik/arduino_uno_r3_usbc.dsn -do /home/boltzmann6/chip_design/chip_design/rutwik/arduino_uno_r3_usbc.ses -mp 12 -mt 4 -da --gui.enabled=false --logging.console.level=WARN
+  [FREEROUTER] Timed out after 10 minutes.
+  [FREEROUTER] Autorouting failed — keeping original board.
+routing ok: False
+GND pour added on B.Cu.
+Added 0 GND stitching vias.
+Saved routed board /home/boltzmann6/chip_design/chip_design/rutwik/arduino_uno_r3_usbc.kicad_pcb
