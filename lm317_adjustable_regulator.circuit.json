@@ -1,0 +1,17 @@
+{
+  "components": [
+    {"ref": "J1",  "type": "connector_01x02", "value": "VIN",  "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical", "x": 44.45,  "y": 107.95, "rotation": 0},
+    {"ref": "C1",  "type": "C", "value": "0.1uF", "footprint": "Capacitor_SMD:C_0805_2012Metric", "x": 63.50,  "y": 120.65, "rotation": 0},
+    {"ref": "U1",  "type": "Regulator_Linear:LM317_TO-220", "value": "LM317", "footprint": "Package_TO_SOT_THT:TO-220-3_Vertical", "x": 101.60, "y": 107.95, "rotation": 0},
+    {"ref": "R1",  "type": "R", "value": "240", "footprint": "Resistor_SMD:R_0805_2012Metric", "x": 114.30, "y": 111.76, "rotation": 0},
+    {"ref": "C2",  "type": "C", "value": "1uF", "footprint": "Capacitor_SMD:C_0805_2012Metric", "x": 139.70, "y": 120.65, "rotation": 0},
+    {"ref": "J2",  "type": "connector_01x02", "value": "VOUT", "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical", "x": 158.75, "y": 107.95, "rotation": 0},
+    {"ref": "RV1", "type": "Device:R_Potentiometer", "value": "5k", "footprint": "Potentiometer_THT:Potentiometer_Bourns_3296W_Vertical", "x": 86.36,  "y": 120.65, "rotation": 0}
+  ],
+  "nets": [
+    {"name": "VIN",  "pins": [{"ref": "J1", "pin": "1"}, {"ref": "C1", "pin": "1"}, {"ref": "U1", "pin": "3"}]},
+    {"name": "VOUT", "pins": [{"ref": "U1", "pin": "2"}, {"ref": "R1", "pin": "1"}, {"ref": "C2", "pin": "1"}, {"ref": "J2", "pin": "1"}]},
+    {"name": "GND",  "pins": [{"ref": "J1", "pin": "2"}, {"ref": "C1", "pin": "2"}, {"ref": "C2", "pin": "2"}, {"ref": "J2", "pin": "2"}, {"ref": "RV1", "pin": "2"}, {"ref": "RV1", "pin": "3"}]},
+    {"name": "ADJ",  "pins": [{"ref": "U1", "pin": "1"}, {"ref": "R1", "pin": "2"}, {"ref": "RV1", "pin": "1"}]}
+  ]
+}

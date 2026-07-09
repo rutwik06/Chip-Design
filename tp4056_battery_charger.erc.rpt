@@ -1,0 +1,29 @@
+ERC report (2026-07-08T12:38:45+0000, Encoding UTF8)
+
+***** Sheet /
+[lib_symbol_mismatch]: Symbol 'PWR_FLAG' doesn't match copy in library 'power'
+    ; warning
+    @(68.58 mm, 72.39 mm): Symbol #FLG001 [PWR_FLAG]
+[lib_symbol_mismatch]: Symbol 'PWR_FLAG' doesn't match copy in library 'power'
+    ; warning
+    @(68.58 mm, 74.93 mm): Symbol #FLG002 [PWR_FLAG]
+[lib_symbol_mismatch]: Symbol 'C' doesn't match copy in library 'Device'
+    ; warning
+    @(114.30 mm, 59.69 mm): Symbol C1 [C]
+[lib_symbol_mismatch]: Symbol 'TP4056-42-ESOP8' doesn't match copy in library 'Battery_Management'
+    ; warning
+    @(139.70 mm, 72.39 mm): Symbol U1 [TP4056-42-ESOP8]
+[lib_symbol_mismatch]: Symbol 'C' doesn't match copy in library 'Device'
+    ; warning
+    @(165.10 mm, 59.69 mm): Symbol C2 [C]
+[lib_symbol_mismatch]: Symbol 'R' doesn't match copy in library 'Device'
+    ; warning
+    @(127.00 mm, 135.89 mm): Symbol R1 [R]
+[lib_symbol_mismatch]: Symbol 'R' doesn't match copy in library 'Device'
+    ; warning
+    @(165.10 mm, 97.79 mm): Symbol R3 [R]
+[lib_symbol_mismatch]: Symbol 'R' doesn't match copy in library 'Device'
+    ; warning
+    @(190.50 mm, 135.89 mm): Symbol R2 [R]
+
+ ** ERC messages: 8  Errors 0  Warnings 8

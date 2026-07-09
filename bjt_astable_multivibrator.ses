@@ -1,0 +1,216 @@
+(session bjt_astable_multivibrator
+  (base_design bjt_astable_multivibrator)
+  (placement
+    (resolution um 10)
+    (component Resistor_SMD:R_0805_2012Metric
+      (place R4 460000 -70000 front 0)
+      (place R2 370000 -70000 front 0)
+      (place R1 180000 -70000 front 0)
+      (place R3 90000 -70000 front 0)
+    )
+    (component Capacitor_SMD:C_0805_2012Metric
+      (place C1 240000 -240000 front 0)
+      (place C2 310000 -240000 front 0)
+    )
+    (component "Package_TO_SOT_THT:TO-92_Inline"
+      (place Q2 370000 -170000 front 0)
+      (place Q1 180000 -170000 front 0)
+    )
+  )
+  (was_is
+  )
+  (routes 
+    (resolution um 10)
+    (parser
+      (host_cad "KiCad's Pcbnew")
+      (host_version "9.0.7-9.0.7~ubuntu25.10.1")
+    )
+    (library_out 
+      (padstack "Via[0-1]_600:300_um"
+        (shape
+          (circle F.Cu 6000 0 0)
+        )
+        (shape
+          (circle B.Cu 6000 0 0)
+        )
+        (attach off)
+      )
+      (padstack "Via[0-1]_600:300_um"
+        (shape
+          (circle F.Cu 6000 0 0)
+        )
+        (shape
+          (circle B.Cu 6000 0 0)
+        )
+        (attach off)
+      )
+    )
+    (network_out 
+      (net BASE1
+        (wire
+          (path F.Cu 2000
+            192700 -170000
+            192700 -217471
+            225678 -250449
+            235468 -250449
+            240000 -245917
+            240000 -233783
+            244400 -229383
+            308883 -229383
+            319500 -240000
+          )
+        )
+        (wire
+          (path F.Cu 2000
+            192700 -164741
+            192700 -170000
+          )
+        )
+        (wire
+          (path F.Cu 2000
+            192700 -164741
+            192700 -159483
+          )
+        )
+        (wire
+          (path F.Cu 2000
+            192700 -159483
+            188608 -159483
+            99125 -70000
+          )
+        )
+      )
+      (net BASE2
+        (wire
+          (path F.Cu 2000
+            249500 -240000
+            264305 -254805
+            325891 -254805
+            382700 -197996
+            382700 -180517
+          )
+        )
+        (wire
+          (path F.Cu 2000
+            382700 -170000
+            382700 -180517
+          )
+        )
+        (wire
+          (path F.Cu 2000
+            382700 -180517
+            399300 -180517
+            469125 -110692
+            469125 -70000
+          )
+        )
+      )
+      (net GND
+        (wire
+          (path B.Cu 2000
+            370000 -170000
+            361733 -170000
+          )
+        )
+        (wire
+          (path B.Cu 2000
+            180000 -170000
+            180000 -180517
+          )
+        )
+        (wire
+          (path B.Cu 2000
+            180000 -180517
+            351216 -180517
+            361733 -170000
+          )
+        )
+      )
+      (net OUT1
+        (wire
+          (path F.Cu 2000
+            230500 -240000
+            213667 -223167
+            213667 -170000
+          )
+        )
+        (wire
+          (path F.Cu 2000
+            209534 -170000
+            189125 -149591
+            189125 -70000
+          )
+        )
+        (wire
+          (path F.Cu 2000
+            209534 -170000
+            213667 -170000
+          )
+        )
+        (wire
+          (path F.Cu 2000
+            205400 -170000
+            209534 -170000
+          )
+        )
+      )
+      (net OUT2
+        (wire
+          (path F.Cu 2000
+            379125 -159483
+            363026 -159483
+            329014 -193495
+            329014 -245668
+            324377 -250305
+            310805 -250305
+            300500 -240000
+          )
+        )
+        (wire
+          (path F.Cu 2000
+            395400 -170000
+            395400 -159483
+          )
+        )
+        (wire
+          (path F.Cu 2000
+            379125 -159483
+            395400 -159483
+          )
+        )
+        (wire
+          (path F.Cu 2000
+            379125 -159483
+            379125 -70000
+          )
+        )
+      )
+      (net VCC
+        (wire
+          (path F.Cu 2000
+            360875 -70000
+            370921 -59954
+            440829 -59954
+            450875 -70000
+          )
+        )
+        (wire
+          (path F.Cu 2000
+            170875 -70000
+            180943 -59932
+            350807 -59932
+            360875 -70000
+          )
+        )
+        (wire
+          (path F.Cu 2000
+            80875 -70000
+            90995 -59880
+            160755 -59880
+            170875 -70000
+          )
+        )
+      )
+    )
+  )
+)

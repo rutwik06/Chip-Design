@@ -1,0 +1,99 @@
+(session lm7805_voltage_regulator
+  (base_design lm7805_voltage_regulator)
+  (placement
+    (resolution um 10)
+    (component Capacitor_SMD:C_0805_2012Metric
+      (place C1 90000 -150000 front 0)
+      (place C2 380000 -150000 front 0)
+    )
+    (component "Package_TO_SOT_THT:TO-220-3_Vertical"
+      (place U1 220000 -150000 front 0)
+    )
+  )
+  (was_is
+  )
+  (routes 
+    (resolution um 10)
+    (parser
+      (host_cad "KiCad's Pcbnew")
+      (host_version "9.0.7-9.0.7~ubuntu25.10.1")
+    )
+    (library_out 
+      (padstack "Via[0-1]_600:300_um"
+        (shape
+          (circle F.Cu 6000 0 0)
+        )
+        (shape
+          (circle B.Cu 6000 0 0)
+        )
+        (attach off)
+      )
+      (padstack "Via[0-1]_600:300_um"
+        (shape
+          (circle F.Cu 6000 0 0)
+        )
+        (shape
+          (circle B.Cu 6000 0 0)
+        )
+        (attach off)
+      )
+    )
+    (network_out 
+      (net +5V
+        (wire
+          (path F.Cu 2000
+            270800 -150000
+            370500 -150000
+          )
+        )
+      )
+      (net GND
+        (wire
+          (path F.Cu 2000
+            250421 -150000
+            237404 -136983
+            112517 -136983
+            99500 -150000
+          )
+        )
+        (wire
+          (path F.Cu 2000
+            250421 -150000
+            257942 -150000
+          )
+        )
+        (wire
+          (path F.Cu 2000
+            245400 -150000
+            250421 -150000
+          )
+        )
+        (wire
+          (path F.Cu 2000
+            257942 -150000
+            257942 -155487
+            265588 -163133
+            376367 -163133
+            389500 -150000
+          )
+        )
+      )
+      (net VIN
+        (wire
+          (path F.Cu 2000
+            220000 -150000
+            207458 -150000
+          )
+        )
+        (wire
+          (path F.Cu 2000
+            207458 -150000
+            197045 -160413
+            90913 -160413
+            80500 -150000
+          )
+        )
+      )
+    )
+  )
+)

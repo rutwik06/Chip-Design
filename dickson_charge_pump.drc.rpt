@@ -1,0 +1,70 @@
+** Drc report for dickson_charge_pump.kicad_pcb **
+** Created on 2026-07-07T07:19:54+0000 **
+
+** Found 0 DRC violations **
+
+** Found 15 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(4.0000 mm, 20.0000 mm): PTH pad 1 [CLK] of J2
+    @(17.9500 mm, 20.0000 mm): Pad 2 [CLK] of C1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(17.9500 mm, 20.0000 mm): Pad 2 [CLK] of C1 on F.Cu
+    @(37.9500 mm, 20.0000 mm): Pad 2 [CLK] of C3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(4.0000 mm, 10.5400 mm): PTH pad 2 [GND] of J1
+    @(61.4750 mm, 20.0000 mm): Pad 2 [GND] of C5 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(4.0000 mm, 8.0000 mm): PTH pad 1 [VIN] of J1
+    @(13.6500 mm, 8.0000 mm): Pad 2 [VIN] of D1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(50.3500 mm, 8.0000 mm): Pad 1 [VOUT] of D5 on F.Cu
+    @(58.5250 mm, 20.0000 mm): Pad 1 [VOUT] of C5 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(10.3500 mm, 8.0000 mm): Pad 1 [n1] of D1 on F.Cu
+    @(16.0500 mm, 20.0000 mm): Pad 1 [n1] of C1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(23.6500 mm, 8.0000 mm): Pad 2 [n1] of D2 on F.Cu
+    @(10.3500 mm, 8.0000 mm): Pad 1 [n1] of D1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(20.3500 mm, 8.0000 mm): Pad 1 [n2] of D2 on F.Cu
+    @(26.0500 mm, 20.0000 mm): Pad 1 [n2] of C2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(33.6500 mm, 8.0000 mm): Pad 2 [n2] of D3 on F.Cu
+    @(20.3500 mm, 8.0000 mm): Pad 1 [n2] of D2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(30.3500 mm, 8.0000 mm): Pad 1 [n3] of D3 on F.Cu
+    @(36.0500 mm, 20.0000 mm): Pad 1 [n3] of C3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(43.6500 mm, 8.0000 mm): Pad 2 [n3] of D4 on F.Cu
+    @(30.3500 mm, 8.0000 mm): Pad 1 [n3] of D3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(40.3500 mm, 8.0000 mm): Pad 1 [n4] of D4 on F.Cu
+    @(46.0500 mm, 20.0000 mm): Pad 1 [n4] of C4 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(53.6500 mm, 8.0000 mm): Pad 2 [n4] of D5 on F.Cu
+    @(40.3500 mm, 8.0000 mm): Pad 1 [n4] of D4 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(27.9500 mm, 20.0000 mm): Pad 2 [nCLK] of C2 on F.Cu
+    @(4.0000 mm, 22.5400 mm): PTH pad 2 [nCLK] of J2
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(47.9500 mm, 20.0000 mm): Pad 2 [nCLK] of C4 on F.Cu
+    @(27.9500 mm, 20.0000 mm): Pad 2 [nCLK] of C2 on F.Cu
+
+** Found 0 Footprint errors **
+
+** End of Report **
